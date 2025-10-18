@@ -4,15 +4,18 @@
   color: #333;
   font-family: Lato, sans-serif;
 }
+
 .todo-app__header {
   width: 500px;
   margin: 0 auto;
   display: block;
   text-align: right;
 }
+
 .todo-app__header-img {
   width: 100%;
 }
+
 .todo-app__header-link {
   font-family: fantasy, cursive;
 }
@@ -21,26 +24,32 @@
   .todo-app__header { text-align: center;
   }
 }
+
 .todo-app {
   display: block;
   width: 500px;
   margin: 0 auto 0;
 }
+
 .todo-app__input-wrapper {
   display: flex;
 }
+
 .todo-app__list {
   margin: 0;
   padding: 0px;
 }
+
 .todo-app__item,
 .todo-app__heading {
   list-style: none;
 }
+
 .todo-app__input,
 .todo-app__button {
   outline: none;
 }
+
 .todo-app__button {
   background: none;
   border: 0px;
@@ -50,9 +59,11 @@
   font-family: Lato, sans-serif;
   cursor: pointer;
 }
+
 .todo-app__button:hover {
   color: #3a3a3a;
 }
+
 /* Heading */
 .todo-app__heading,
 .todo-app__label[for="new-task"] {
@@ -64,6 +75,7 @@
   margin: 0;
   text-transform: uppercase;
 }
+
 .todo-app__input[type="text"],
 .todo-app__task-input {
   margin: 0;
@@ -77,6 +89,7 @@
   font-family: Lato, sans-serif;
   color: #888;
 }
+
 .todo-app__input[type="text"]:focus,
 .todo-app__task-input:focus {
   color: #333;
@@ -87,6 +100,7 @@
   display: block;
   margin: 0 0 20px;
 }
+
 .todo-app__input#new-task {
   flex-grow: 1;
 }
@@ -96,11 +110,11 @@
   overflow: hidden;
   padding: 20px 0;
   border-bottom: 1px solid #eee;
-
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
+
 .todo-app__item > * {
   vertical-align: middle;
 }
@@ -108,20 +122,24 @@
 .todo-app__item > .todo-app__checkbox {
   margin: 0 10px;
 }
+
 .todo-app__item > .todo-app__task-label {
   padding-left: 10px;
   box-sizing: border-box;
   font-size: 18px;
   width: 226px;
 }
+
 .todo-app__item > .todo-app__task-input {
   width: 226px;
 }
+
 .todo-app__button--delete .todo-app__delete-icon {
   height: 2em;
   transform: rotateZ(45deg);
   transition: transform 200ms ease-in;
 }
+
 .todo-app__button--delete .todo-app__delete-icon:hover {
   transform: rotateZ(0);
 }
